@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amangeldi – Website Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f7;--surface:#fff;--ink:#14213d;--muted:#55627a;--line:#d5dce8;--accent:#2f5bff;--on-accent:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--surface:#17213a;--ink:#e8edf8;--muted:#9aa8c4;--line:#2a3757;--accent:#7a97ff;--on-accent:#0f1626}}
+:root[data-theme="dark"]{--bg:#0f1626;--surface:#17213a;--ink:#e8edf8;--muted:#9aa8c4;--line:#2a3757;--accent:#7a97ff;--on-accent:#0f1626}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header b{font:800 20px "Bricolage Grotesque",sans-serif}
+header a.btn{padding:8px 16px;font-size:15px}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500;padding:14px 24px;border-radius:999px}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.hero{display:grid;gap:36px;padding:28px 0 64px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr 1fr;padding-top:56px}}
+.hero h1{font-size:clamp(38px,7vw,64px);font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:46ch;margin:18px 0 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.browser{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(20,33,61,.35)}
+.bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.page{padding:18px;display:grid;gap:10px}
+.page .l{height:12px;border-radius:6px;background:var(--line)}
+.page .big{height:26px;width:70%;background:var(--ink);opacity:.85}
+.page .btnm{height:26px;width:90px;border-radius:13px;background:var(--accent);animation:pulse 2.4s ease-in-out 1}
+.page .g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.page .g div{height:64px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+@keyframes pulse{50%{transform:scale(1.15)}}
+@media(prefers-reduced-motion:reduce){.page .btnm{animation:none}}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(28px,5vw,40px);font-weight:700;margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:56ch}
+.grid{display:grid;gap:16px}
+@media(min-width:720px){.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.thumb{height:130px;border-radius:10px;margin-bottom:16px;display:flex;align-items:flex-end;padding:12px;font:700 15px "Bricolage Grotesque",sans-serif;color:#fff}
+.t1{background:linear-gradient(135deg,#2f5bff,#6f8bff)}.t2{background:linear-gradient(135deg,#0f8b7d,#3cc2a8)}.t3{background:linear-gradient(135deg,#d6486b,#f28a6b)}
+.step b{font:800 30px "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.price{font:800 36px "Bricolage Grotesque",sans-serif;margin:6px 0 12px}
+.card ul{margin:0 0 4px;padding-left:18px;color:var(--muted);font-size:16px}
+.card.pop{border:2px solid var(--accent)}
+.contact{text-align:center}
+.contact .row{justify-content:center}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><b>Amangeldi</b><a class="btn" href="#contact">Hire me</a></header>
+
+<div class="hero">
+<div>
+<h1>Websites that turn visitors into customers.</h1>
+<p>I design and build fast, mobile-friendly websites for small businesses and freelancers. Clear communication, on-time delivery, free revisions.</p>
+<div class="row"><a class="btn" href="#contact">Start your project</a><a class="btn alt" href="#work">See my work</a></div>
+</div>
+<div class="browser" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i></div>
+<div class="page"><div class="l big"></div><div class="l" style="width:90%"></div><div class="l" style="width:60%"></div><div class="btnm"></div><div class="g"><div></div><div></div><div></div></div></div>
+</div>
+</div>
+</div>
+
+<section id="services"><div class="wrap">
+<h2>What I build</h2>
+<p class="sub">Every site is hand-coded in HTML, CSS and JavaScript. No bloated templates.</p>
+<div class="grid c3">
+<div class="card"><h3>Business websites</h3><p>A clean multi-page site that explains what you do and makes it easy to contact you.</p></div>
+<div class="card"><h3>Landing pages</h3><p>One focused page built to sell a product, collect emails or book calls.</p></div>
+<div class="card"><h3>Portfolio sites</h3><p>Show your work online with a fast gallery that looks great on any phone.</p></div>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Selected work</h2>
+<p class="sub">Real projects I built from scratch.</p>
+<div class="grid c3">
+<div class="card"><div class="thumb t1">Web game</div><h3>Gahryman</h3><p>An interactive browser game coded from scratch with HTML, CSS and JavaScript.</p></div>
+<div class="card"><div class="thumb t2">Education</div><h3>English learning website</h3><p>A clear, easy-to-use site that helps students learn English online.</p></div>
+<div class="card"><div class="thumb t3">Online store</div><h3>VPN sales website</h3><p>A website that presents VPN plans and prices and makes it easy to buy.</p><p style="margin-top:14px"><a class="btn alt" style="padding:8px 16px;font-size:15px" href="https://amangeldiagajanow7-max.github.io/Happvpn/" target="_blank" rel="noopener">View live project</a></p></div>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<h2>How we work together</h2>
+<p class="sub">Four steps from message to launch.</p>
+<div class="grid c4">
+<div class="card step"><b>1</b><h3>Brief</h3><p>You tell me your goals, content and examples you like.</p></div>
+<div class="card step"><b>2</b><h3>Design</h3><p>I send a preview so you can approve the look.</p></div>
+<div class="card step"><b>3</b><h3>Build</h3><p>I code the site and test it on phone and desktop.</p></div>
+<div class="card step"><b>4</b><h3>Launch</h3><p>Revisions, then delivery of all files.</p></div>
+</div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+<h2>Packages</h2>
+<p class="sub">Example prices. Set your own to match your Fiverr gigs.</p>
+<div class="grid c3">
+<div class="card"><h3>Basic</h3><div class="price">$50</div><ul><li>1 landing page</li><li>Mobile friendly</li><li>2 revisions</li></ul></div>
+<div class="card pop"><h3>Standard</h3><div class="price">$120</div><ul><li>Up to 5 pages</li><li>Contact form</li><li>4 revisions</li></ul></div>
+<div class="card"><h3>Premium</h3><div class="price">$250</div><ul><li>Up to 10 pages</li><li>Basic SEO setup</li><li>Unlimited revisions</li></ul></div>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s build your website</h2>
+<p class="sub" style="margin-inline:auto">Tell me about your project and I’ll reply within 24 hours.</p>
+<div class="row"><a class="btn" href="mailto:amangeldiagajanow7@gmail.com">amangeldiagajanow7@gmail.com</a><a class="btn alt" href="https://www.fiverr.com/amangeldi7">My Fiverr profile</a></div>
+</div></section>
+
+<footer>© 2026 Amangeldi</footer>
+</body>
+</html>
